@@ -25,6 +25,7 @@ const TARGETS = [
   { star: 'hmh', name: '侯明昊的桃园杂货铺', uid: '7821215116', kind: 'related', tag: '桃园杂货铺' },
   { star: 'hmh', name: '侯会有期-昊友汇', uid: '2125740311', kind: 'related', tag: '昊友汇' },
   { star: 'hmh', name: '桃圈播报员', uid: '7845560949', kind: 'related', tag: '桃圈' },
+  { star: 'hmh', name: '桃园云包小分队1', uid: '8321117094', kind: 'related', tag: '桃园杂货铺' },
   { star: 'lyx', name: '卢昱晓', uid: '5503575607', kind: 'own', tag: '本人' },
   { star: 'lyx', name: '卢昱晓工作室', uid: '7879051570', kind: 'related', tag: '工作室' },
   { star: 'lyx', name: '卢昱晓官方粉丝后援会', uid: '7339071023', kind: 'related', tag: '后援会' },
