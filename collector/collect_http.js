@@ -42,6 +42,7 @@ const TARGETS = JSON.parse(process.env.STARHUB_TARGETS || JSON.stringify([
   { star: 'hmh', name: '侯明昊的桃园杂货铺', uid: '7821215116', kind: 'related', tag: '桃园杂货铺' },
   { star: 'hmh', name: '侯会有期-昊友汇', uid: '2125740311', kind: 'related', tag: '昊友汇' },
   { star: 'hmh', name: '桃圈播报员', uid: '7845560949', kind: 'related', tag: '桃圈' },
+  { star: 'hmh', name: '桃园云包小分队1', uid: '8321117094', kind: 'related', tag: '桃园杂货铺' },
   { star: 'lyx', name: '卢昱晓', uid: '5503575607', kind: 'own', tag: '本人' },
   { star: 'lyx', name: '卢昱晓工作室', uid: '7879051570', kind: 'related', tag: '工作室' },
   { star: 'lyx', name: '卢昱晓官方粉丝后援会', uid: '7339071023', kind: 'related', tag: '后援会' },
@@ -155,7 +156,7 @@ async function fetchMyblog(target, cookie, page) {
   if (!t.trim().startsWith('{')) throw new Error('非 JSON 响应（Cookie 可能已过期）');
   const j = JSON.parse(t);
   /* 把"未登录"响应从静默空结果改成明确报错，避免再出现"12 个账号全空却无错误"的盲区 */
-  if (j.ok === -100 || (j && j.ok === 0 && !j.data)) throw new Error('Cookie 未登录(-100)：请重新导出登录后的微博 Cookie');
+  if (j.ok === -100 || (j && j.ok === 0 && !j.data)) throw new Error('Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie');
   if (!j.data) throw new Error('响应缺少 data 字段');
   const list = (j.data && j.data.list) || [];
   return list.map(mb => norm(mb, target)).filter(p => p && p.time);
