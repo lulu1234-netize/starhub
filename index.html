@@ -603,7 +603,7 @@ Object.keys(DATA).forEach(k=>{
 
 /* 各明星的相关账号筛选 tab（与采集器 TARGETS 的 name 精确对应，account 匹配） */
 const STAR_REL = {
-  hmh: ['侯明昊工作室','侯明昊全球后援会','侯明昊的桃园杂货铺','侯会有期-昊友汇','桃圈播报员'],
+  hmh: ['侯明昊工作室','侯明昊全球后援会','侯明昊的桃园杂货铺','侯会有期-昊友汇','桃圈播报员','桃园云包小分队1'],
   lyx: ['卢昱晓工作室','卢昱晓官方粉丝后援会','噜噜哈嘿','鲈鱼烧小卖部','小雨露传声筒']
 };
 
@@ -662,7 +662,7 @@ function getStarImg(s){ return store.getItem(IMG_KEY(s.id)) || s.img; }
    · 已读记录写独立键 starhub_read_share，不碰正常键 starhub_read，也不落 SNAP 锁定标记
      → 本人手机（无该参数）与后续正常使用完全不受影响。 */
 const SHARE_MODE = /(?:^|[?&])share=1(?:&|$)/.test(location.search);
-const APP_VER = '20261030a';   /* 前端版本号：改动 index.html 时同步 +1 并更新 meta.json，App 会自动重载拿到新代码 */
+const APP_VER = '20261215a';   /* 前端版本号：改动 index.html 时同步 +1 并更新 meta.json，App 会自动重载拿到新代码 */
 const SHARE_UNREAD = new Set();   /* 分享版里手动「取消已读」的帖，避免被轮询重新标回已读 */
 const READ_KEY = SHARE_MODE ? 'starhub_read_share' : 'starhub_read';
 const SNAP_KEY = 'starhub_snap_done';
@@ -1370,7 +1370,7 @@ function reuid(){
    （采集器早期用「昵称包含明星名」判本人，会把工作室误判成本人；此处兜底纠正） */
 const ACCT_TAGS = {
   '侯明昊工作室':'工作室', '侯明昊全球后援会':'全球后援会', '侯明昊的桃园杂货铺':'桃园杂货铺',
-  '侯会有期-昊友汇':'昊友汇', '桃圈播报员':'桃圈', '桃园云包小分队':'桃园杂货铺',
+  '侯会有期-昊友汇':'昊友汇', '桃圈播报员':'桃圈', '桃园云包小分队':'桃园杂货铺', '桃园云包小分队1':'桃园杂货铺',
   '卢昱晓工作室':'工作室', '卢昱晓官方粉丝后援会':'后援会', '噜噜哈嘿':'粉丝号',
   '鲈鱼烧小卖部':'小卖部', '小雨露传声筒':'传声筒'
 };
