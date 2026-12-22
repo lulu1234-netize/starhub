@@ -1,6 +1,6 @@
 {
-  "at": 1797932247745,
-  "atStr": "2026-12-22 17:37:27",
+  "at": 1797959460482,
+  "atStr": "2026-12-23 01:11:00",
   "cookie": true,
   "cookieKeys": [
     "SUB",
@@ -9,62 +9,62 @@
     "XSRF-TOKEN"
   ],
   "weibo": {
-    "ok": [
+    "ok": [],
+    "empty": [],
+    "fail": [
       {
         "name": "侯明昊",
-        "count": 22
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "侯明昊工作室",
-        "count": 21
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "侯明昊全球后援会",
-        "count": 27
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "侯明昊的桃园杂货铺",
-        "count": 20
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "侯会有期-昊友汇",
-        "count": 20
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "桃圈播报员",
-        "count": 21
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "桃园云包小分队",
-        "count": 20
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "卢昱晓",
-        "count": 20
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "卢昱晓工作室",
-        "count": 20
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "卢昱晓官方粉丝后援会",
-        "count": 30
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "噜噜哈嘿",
-        "count": 22
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "鲈鱼烧小卖部",
-        "count": 21
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       },
       {
         "name": "小雨露传声筒",
-        "count": 20
+        "err": "Cookie 未登录(-100)：GitHub Secrets 里的 WEIBO_COOKIE 不是有效登录态（复制时多半被截断，或导出时浏览器未登录）。请用 check_cookie.js 本地验证：两个本人账号都 ok=1 才算有效，再从「已登录」的 mymblog 请求复制完整 cookie"
       }
-    ],
-    "empty": [],
-    "fail": []
+    ]
   },
   "total": 881,
   "dist": {
